@@ -6,6 +6,7 @@ Với hệ thống của bạn đang dùng MongoDB 8.0, 2 node Replica Set, mỗ
 - Bảo vệ tài nguyên: giới hạn tiến trình, file descriptor và giám sát kết nối.
 
 1. Các tham số tương đương với database khác
+
 |MongoDB|Ý nghĩa|Giá trị mặc định / đề xuất|
 |---|---|---|
 |net.maxIncomingConnections|Số kết nối đồng thời tối đa vào MongoDB|Linux tự tính theo ulimit; có thể đặt rõ|
