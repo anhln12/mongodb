@@ -142,6 +142,19 @@ db.createUser({
     { role: "readWrite", db: "appdb" }
   ]
 })
+
+use myapp_db
+
+db.createUser({
+    user: "myapp_owner",
+    pwd: "StrongPassword@2026",
+    roles: [
+        {
+            role: "dbOwner",
+            db: "myapp_db"
+        }
+    ]
+})
 ```
 Kiểm tra kết nối ngoài bằng URI có xác thực
 ```
